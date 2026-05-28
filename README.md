@@ -11,9 +11,9 @@
 
 **Integrantes:**
 - Carlos Pérez
-- *[Integrante 2]*
-- *[Integrante 3]*
-- *[Integrante 4]*
+- Orlando Arias
+- Sebastian Calderon
+- Marco Chaparro
 
 ---
 
