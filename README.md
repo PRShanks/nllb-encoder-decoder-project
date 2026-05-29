@@ -1,4 +1,4 @@
-# 🌍 NLLB-200: No Language Left Behind
+#  NLLB-200: No Language Left Behind
 ## Implementación de Arquitectura Transformer Encoder–Decoder para Traducción Automática
 
 [![Paper](https://img.shields.io/badge/Paper-arXiv%3A2207.04672-red)](https://arxiv.org/abs/2207.04672)
